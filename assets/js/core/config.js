@@ -20,7 +20,7 @@ export const CONFIG = {
   USE_MOCK: false,
 
   // SUPER APP: URL Web App server terpadu (folder server/). HARUS SAMA dengan API_URL di /assets/pj/pj.js.
-  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbz3XEBqStwHC-VfYl2v5bqDg0GNZqHToRZVYXN0I0mjxZfklxDosT2k091-txqjZ3FHLw/exec",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzEAs-KaDkspJ-FX2tX64x0zbwRdEUVtsoL1oMsILPGvnTjuDEEad_22Bd_3GI0R-RR/exec",
 
   // Diisi di Fase 2: OAuth Client ID dari Google Cloud Console (untuk Google Sign-In).
   GOOGLE_CLIENT_ID: "147292358449-k4p0l3fnur271gmduq0su3lcp15l8va1.apps.googleusercontent.com",
